@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil — Lara</title>
+  <style>
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#000;color:#fff}
+    .wrap{max-width:1100px;margin:0 auto;padding:20px}
+    .btn{display:inline-block;padding:14px 18px;border-radius:12px;background:linear-gradient(45deg,#ff0080,#7f00ff);
+         color:#fff;text-decoration:none;font-weight:700;box-shadow:0 0 14px rgba(255,0,150,.25)}
+    .btn:hover{box-shadow:0 0 20px rgba(255,0,150,.5);transform:scale(1.02)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}}
+    img{width:100%;height:100%;object-fit:cover;border-radius:14px;transition:transform 0.3s ease}
+    img:hover{transform:scale(1.02)}
+    footer{margin:24px 0 8px;color:#ccc;font-size:12px;text-align:center}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px">
+      <div style="font-weight:900;letter-spacing:.5px">Casa X <span style="color:#ff4db7">🔞 18+</span></div>
+      <a href="area.html" style="color:#bbb;text-decoration:none">← Voltar</a>
+    </header>
+
+    <div class="hero">
+      <div>
+        <img src="https://i.imgur.com/EePg7G3.png" alt="Lara — foto principal">
+      </div>
+      <div>
+        <h1 style="margin:0 0 8px">Lara</h1>
+        <p style="margin:0 0 10px;color:#bbb">Idade: 24 &nbsp;•&nbsp; Altura: 1,70 m</p>
+        <p style="margin:0 0 18px;color:#ddd;line-height:1.55">
+          Lara é uma alma artística e sensível que valoriza as pequenas coisas da vida. Solteira e em busca de conexões verdadeiras, 
+          ela adora conversas profundas sobre arte, música e filosofia. Procura alguém que aprecie sua sensibilidade e queira 
+          compartilhar momentos especiais, desde um café tranquilo até aventuras espontâneas pela cidade.
+        </p>
+
+        <p style="margin:0 0 16px;color:#ffc7ec;line-height:1.55">
+          Nós da Casa X trabalhamos de forma honesta e transparente. Como acabamos de abrir novas unidades, 
+          estamos com desconto especial: pague metade agora e o restante após a entrega do conteúdo contratado.
+        </p>
+
+        <a class="btn" href="https://go.paradisepagbr.com/dirj2zoius" target="_blank">Assinar Agora</a>
+      </div>
+    </div>
+
+    <footer>
+      <div>casa de entretenimento para maiores</div>
+    </footer>
+  </div>
+
+  <script>
+    // Check if user is logged in
+    if (!sessionStorage.getItem('isLoggedIn')) {
+      window.location.href = 'login.html';
+    }
+  </script>
+</body>
+</html>
